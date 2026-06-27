@@ -1,0 +1,9 @@
+[package]
+name = "generic_traiter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[build-dependencies]
+file_ref={ git="https://github.com/SuccessfullyFailed/file_ref" }
